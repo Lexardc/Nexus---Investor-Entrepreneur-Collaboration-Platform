@@ -1,0 +1,122 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Nexus Platform - Professional Investor & Entrepreneur Collaboration
+   * Tailwind CSS theme with modern, professional colors
+   * tailwind.config.ts expects HSL values.
+  */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 225 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 225 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 25% 15%;
+
+    --primary: 218 95% 45%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 265 70% 55%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 266 95% 50%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 96%;
+    --ring: 218 95% 45%;
+
+    --success: 142 71% 45%;
+    --warning: 38 92% 50%;
+    --info: 219 96% 52%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 220 25% 97%;
+    --sidebar-foreground: 225 25% 20%;
+    --sidebar-primary: 218 95% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 266 95% 50%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 220 13% 90%;
+    --sidebar-ring: 218 95% 45%;
+  }
+
+  .dark {
+    --background: 225 25% 12%;
+    --foreground: 210 40% 96%;
+
+    --card: 225 25% 18%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 225 25% 18%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 218 95% 55%;
+    --primary-foreground: 225 25% 12%;
+
+    --secondary: 265 70% 65%;
+    --secondary-foreground: 225 25% 12%;
+
+    --muted: 225 25% 30%;
+    --muted-foreground: 210 20% 65%;
+
+    --accent: 266 95% 60%;
+    --accent-foreground: 225 25% 12%;
+
+    --destructive: 0 84.2% 65%;
+    --destructive-foreground: 225 25% 12%;
+
+    --border: 225 25% 25%;
+    --input: 225 25% 22%;
+    --ring: 218 95% 55%;
+
+    --success: 142 71% 55%;
+    --warning: 38 92% 60%;
+    --info: 219 96% 62%;
+
+    --sidebar-background: 225 25% 10%;
+    --sidebar-foreground: 210 40% 90%;
+    --sidebar-primary: 218 95% 55%;
+    --sidebar-primary-foreground: 225 25% 12%;
+    --sidebar-accent: 266 95% 60%;
+    --sidebar-accent-foreground: 225 25% 12%;
+    --sidebar-border: 225 25% 20%;
+    --sidebar-ring: 218 95% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
